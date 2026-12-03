@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "charm-image-inference"
+version = "0.1.0"
+description = "Single-device inference for CHARM-H in recursive Hilbert order"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.6,<3", "safetensors>=0.4", "Pillow>=9.1", "numpy>=1.24,<3"]
+license-files = ["licenses/*.txt"]
+
+[project.scripts]
+charm-generate = "charm.__main__:main"
+
+[tool.setuptools]
+packages = ["charm"]
